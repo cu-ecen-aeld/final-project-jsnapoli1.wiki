@@ -111,9 +111,9 @@ This project is **not** shared with another course. No components from previous 
 
 | Repository | Contents | Link |
 |------------|----------|------|
-| **Jack's Submission Repo** | Userspace OCR daemon source code, OpenCV preprocessing pipeline, Tesseract integration, espeak-ng TTS integration | [TODO: insert coursera repo link] |
-| **Muthuu's Submission Repo** | Yocto image config, `meta-pagespeak` custom layer, kernel module source, systemd services, udev rules, build scripts. **This repo hosts the Project Overview wiki.**  | [TODO: insert coursera repo link] |
-| **PageSpeak Schedule** | Public repo hosting the GitHub Projects board for sprint tracking | [TODO: insert projects repo link] |
+| **Jack's Submission Repo** | Userspace OCR daemon source code, OpenCV preprocessing pipeline, Tesseract integration, espeak-ng TTS integration | [link](https://github.com/cu-ecen-aeld/final-project-jsnapoli1) |
+| **Muthuu's Submission Repo** | Yocto image config, `meta-pagespeak` custom layer, kernel module source, systemd services, udev rules, build scripts. **This repo hosts the Project Overview wiki.**  | [link](https://github.com/cu-ecen-aeld/final-project-mu2d2) |
+| **PageSpeak Schedule** | Public repo hosting the GitHub Projects board for sprint tracking | [link](https://github.com/users/jsnapoli1/projects/4/views/1) |
 
 ### Yocto Build Repo Layout
 
