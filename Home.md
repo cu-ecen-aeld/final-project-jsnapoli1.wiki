@@ -165,5 +165,5 @@ cu-ecen-aeld/final-project-jsnapoli1/
 
 | Member | Role | Primary Responsibilities |
 |--------|------|------------------------|
-| **Jack Napoli** | System Architecture & Platform Lead | Yocto image build/config, custom V4L2 kernel module, GPIO button driver, udev rules, systemd boot integration, system block diagrams, overall integration testing |
-| **Muthuu Svs** | Application & User Experience Lead | OCR processing pipeline (OpenCV + Tesseract), TTS integration (espeak-ng), userspace daemon design/implementation, detection accuracy tuning, user interaction flow, audio output config |
+| **Muthuu Svs** | System Architecture & Platform Lead | Yocto image build/config, custom V4L2 kernel module, GPIO button driver, udev rules, systemd boot integration, system block diagrams, overall integration testing |
+| **Jack Napoli** | Application & User Experience Lead | OCR processing pipeline (OpenCV + Tesseract), TTS integration (espeak-ng), userspace daemon design/implementation, detection accuracy tuning, user interaction flow, audio output config |
