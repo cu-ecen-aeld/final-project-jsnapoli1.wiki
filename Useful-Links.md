@@ -1,1 +1,1 @@
-[Link to Project](https://github.com/users/jsnapoli1/projects/4)
+[Link to GitHub Project for Issue Tracking](https://github.com/users/jsnapoli1/projects/4)
