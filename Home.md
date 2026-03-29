@@ -74,7 +74,7 @@ The following open source projects will be integrated into the Yocto image. Thes
 
 # Schedule Page
 
-See the [PageSpeak Schedule Page](https://github.com/PageSpeak/pagespeak-source/wiki/PageSpeak-%E2%80%90-Schedule) for the full sprint breakdown, issue tracking, and GitHub Projects board.
+See the [PageSpeak Schedule Page](https://github.com/users/jsnapoli1/projects/4) for the full sprint breakdown, issue tracking, and GitHub Projects board.
 
 # Previously Discussed Content
 
