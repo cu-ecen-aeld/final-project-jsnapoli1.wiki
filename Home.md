@@ -1,6 +1,6 @@
 # Overview
 
-PageSpeak is a portable, embedded OCR-to-speech device designed to assist visually impaired users. A USB camera connected to a Raspberry Pi 4 captures images of printed text on demand via a physical GPIO button press, processes them through an OCR pipeline, and reads the detected text aloud through audio output.
+PageSpeak is a portable, embedded OCR-to-speech device designed to assist visually impaired users. A USB camera connected to a Raspberry Pi 3B/4/5 captures images of printed text on demand via a physical GPIO button press, processes them through an OCR pipeline, and reads the detected text aloud through audio output.
 
 The system is built as a self-contained Yocto Linux image demonstrating the full embedded Linux stack: a custom kernel module for camera frame capture, userspace image processing and OCR, and text-to-speech audio output — all integrated into a single bootable image.
 
@@ -8,7 +8,7 @@ The system is built as a self-contained Yocto Linux image demonstrating the full
 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
-│                    Raspberry Pi 4 — Yocto Image                     │
+│                    Raspberry Pi 3B/4/5 — Yocto Image                │
 │                                                                     │
 │  ┌──────────────────── Kernel Space ──────────────────────┐         │
 │  │                                                        │         │
@@ -50,7 +50,7 @@ Yocto is selected over Buildroot because the layer system cleanly supports addin
 
 # Hardware Platform
 
-**Raspberry Pi 4 Model B** — a supported Yocto platform via the [meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi) BSP layer.
+**Raspberry Pi 3 or Higher** — a supported Yocto platform via the [meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi) BSP layer.
 
 Additional hardware components:
 
