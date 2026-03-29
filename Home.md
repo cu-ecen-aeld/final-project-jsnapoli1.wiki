@@ -111,16 +111,14 @@ This project is **not** shared with another course. No components from previous 
 
 | Repository | Contents | Link |
 |------------|----------|------|
-| **PageSpeak Yocto Build** | Yocto image config, `meta-pagespeak` custom layer, kernel module source, systemd services, udev rules, build scripts. **This repo hosts the Project Overview wiki.** | [TODO: insert org repo link] |
-| **PageSpeak Application** | Userspace OCR daemon source code, OpenCV preprocessing pipeline, Tesseract integration, espeak-ng TTS integration | [TODO: insert org repo link] |
-| **Jack's Submission Repo** | Individual `README.md` linking to this Project Overview | [TODO: insert coursera repo link] |
-| **Muthuu's Submission Repo** | Individual `README.md` linking to this Project Overview | [TODO: insert coursera repo link] |
+| **Jack's Submission Repo** | Userspace OCR daemon source code, OpenCV preprocessing pipeline, Tesseract integration, espeak-ng TTS integration | [TODO: insert coursera repo link] |
+| **Muthuu's Submission Repo** | Yocto image config, `meta-pagespeak` custom layer, kernel module source, systemd services, udev rules, build scripts. **This repo hosts the Project Overview wiki.**  | [TODO: insert coursera repo link] |
 | **PageSpeak Schedule** | Public repo hosting the GitHub Projects board for sprint tracking | [TODO: insert projects repo link] |
 
 ### Yocto Build Repo Layout
 
 ```
-pagespeak-yocto/
+cu-ecen-aeld/final-project-mu2d2/
 ├── meta-pagespeak/                      # Custom Yocto layer
 │   ├── conf/
 │   │   └── layer.conf
@@ -147,7 +145,7 @@ pagespeak-yocto/
 ### Application Repo Layout
 
 ```
-pagespeak-app/
+cu-ecen-aeld/final-project-jsnapoli1/
 ├── src/
 │   ├── main.c                           # Daemon entry point, signal handling
 │   ├── capture.c / capture.h            # V4L2 frame capture interface
