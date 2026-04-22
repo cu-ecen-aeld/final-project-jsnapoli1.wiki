@@ -2,7 +2,7 @@
 This page provide's an overview of Muthuu SVS contributions to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See [final project demo video](https://drive.google.com/file/d/1LkTgy0mhxgTDtFLidpms9lQFVmwJNGL4/view?usp=sharing)
 
 The video demonstrates:
 * Required items for the PageSpeak system
