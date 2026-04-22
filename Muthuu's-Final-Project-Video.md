@@ -16,13 +16,13 @@ The video demonstrates:
 My most difficult challenge when implementing this project were:
 
 * Rescoping sprint issues when tasks became too difficult and required a pivot
-* 
+* developing for different architectures between the rpi5 and rpi3 between each group member made it hard for replicating bugs like the camera test not compiling 
 * Original project proposed using espeak-ng, however, it required a unique yocto recipe to include it
 vs espeak which had existing support in meta-oe
 ...
 # Lessons Learned
 The most important topics I learned from this project were:
 
-Lesson 1
-Lesson 2
+* Scoping sprint issues properly, or after discovering an blocker, pivot and create sub issues to accomplish the goal.
+* Using the log files for yocto effectively in debugging. Isolate the problem by building the individual recipes till success.
 ...
