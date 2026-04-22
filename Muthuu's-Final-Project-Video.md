@@ -5,10 +5,13 @@ This page provide's an overview of Muthuu SVS contributions to the AESD Final Pr
 See <TODO: insert link to video>
 
 The video demonstrates:
+* Required items for the PageSpeak system
+* Proper setup of camera with respect to content
+* Operation of the system
+* Press button
+* See green light on camera
+* wait a few moments and hear audio of page read
 
-Setup of the Pagespeak Device
-Connecting 
-Show feature Z of Widget X
 # Challenges
 My most difficult challenge when implementing this project were:
 
