@@ -2,7 +2,7 @@
 This page provide's an overview of Jack Napoli's contribution to the AESD Final Project
 
 # Video Outline
-See <TODO: insert link to video>
+See [Video Here](https://youtu.be/Q0ivzpGNUCY)
 
 The video demonstrates:
 - Required items for the PageSpeak system
@@ -11,6 +11,8 @@ The video demonstrates:
   - Press button
   - See green light on camera
   - wait a few moments and hear audio of page read
+- Challenges
+- Lessons Learned
 
 # Challenges
 My most difficult challenge when implementing this project were:
